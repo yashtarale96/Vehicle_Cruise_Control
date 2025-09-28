@@ -1,0 +1,15 @@
+# MATLAB temporary/backup files
+*.asv
+*.mex*
+*.p
+*.bak
+*.tmp
+
+# Simulink cache/backup
+*.slxc
+*.autosave
+*.mdl.r20*
+
+# OS files
+.DS_Store
+Thumbs.db
